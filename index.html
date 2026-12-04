@@ -461,6 +461,13 @@ p{max-width:74ch}
     <ol class="pubs">
       <li>
         <div>
+          <h4><span class="me">D. Yang</span>, and A. Lee*<span class="badge">Submitted</span></h4>
+          <p class="venue">Energy-Based Estimation of Target Folding Angles in Multi-DOF Rigid Origami —
+            <em>9th International Meeting on Origami in Science, Mathematics and Education (9OSME)</em>, Xi'an, China, August 2027</p>
+        </div>
+      </li>
+      <li>
+        <div>
           <h4><span class="me">D. Yang</span>, and A. Lee*<span class="ptype oral">ORAL</span><span class="badge ok">2026</span></h4>
           <p class="venue">Diamond pattern-based bi-foldable thick panel origami for reconfigurable structures —
             <em>ASME International Mechanical Engineering Congress and Exposition (IMECE)</em>, Vancouver, Canada, November 2026</p>
@@ -625,6 +632,16 @@ const PROJECTS = [
     outcome:"Applied to the diamond vertex, the method yields four folding modes, each realizable in either direction. Combining module shapes gives 140 deployed configurations (70 shapes under C<sub>4</sub> symmetry, each in two folding directions), and 52 more were counted on recessed pyramidal origami (RPO) tessellation prototypes, fabricated by laser-cutting perforated hinge lines on thin membranes. A single crease pattern of uniformly thick panels therefore reaches at least 192 configurations.",
     tags:["Extended offset crease","Pleat folding","Lagrange multiplier","Nullspace projection","RPO tessellation"],
     ref:"<span class='me'>D. Yang</span>, S. Kim, A. Lee* — submitted to <em>Thin-Walled Structures</em>; presented orally at ASME IMECE 2026" },
+
+  { kicker:"POSTECH · Extreme Mechanics Lab · 2026", badge:"Submitted",
+    pattern:"hinge", img:"images/kresling-state2.gif",
+    short:"Energy-based formulation that predicts where a multi-DOF rigid origami pattern folds to.",
+    title:"Energy-Based Estimation of Target Folding Angles in Multi-DOF Rigid Origami",
+    challenge:"Rigid origami with multiple degrees of freedom can fold into many configurations under a single mountain–valley assignment, so predicting which folding angles a pattern actually reaches is a nontrivial task.",
+    approach:"I introduced an energy-based incremental formulation that estimates the target folding angles using only the crease pattern and its mountain–valley assignment. Each crease is modeled as a revolute hinge, and the closure condition is enforced around every independent loop of the panel–hinge network.",
+    outcome:"For a Kresling ring, the two target states obtained under rotational symmetry agree with the analytic rigid states reported by Reid et al. The formulation also identifies the target states of a diamond recessed pyramidal origami (RPO) module and estimates the deployed forms of a thickened diamond RPO tessellation.",
+    tags:["Rigid origami","Closure condition","Kresling","Thick origami"],
+    ref:"<span class='me'>D. Yang</span>, A. Lee* — submitted to 9OSME, Xi'an, China, 2027" },
 
   { kicker:"POSTECH · Extreme Mechanics Lab · 2025 – Present", badge:"In preparation",
     pattern:"hinge", img:"images/proj-actuator.jpg",
